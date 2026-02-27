@@ -1,0 +1,66 @@
+.legal {
+  display: block;
+}
+
+.legal-header {
+  margin-bottom: 14px;
+}
+
+.legal-title {
+  margin: 0;
+}
+
+.legal-subtitle {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+.legal-card {
+  border: 1px solid #eee;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  line-height: 1.6;
+}
+
+.legal-card h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.legal-card h3 {
+  margin: 18px 0 8px;
+  font-size: 16px;
+}
+
+.legal-card h4 {
+  margin: 14px 0 6px;
+  font-size: 14px;
+}
+
+.legal-card p {
+  margin: 10px 0;
+  color: #555;
+}
+
+.legal-card ul,
+.legal-card ol {
+  margin: 10px 0 10px 20px;
+  color: #555;
+}
+
+.legal-card li {
+  margin-bottom: 6px;
+}
+
+/* Divider */
+.legal-card hr {
+  margin: 14px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* Optional intro paragraph */
+.intro {
+  color: #555;
+}

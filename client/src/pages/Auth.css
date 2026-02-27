@@ -1,0 +1,124 @@
+.auth,
+.auth * {
+  box-sizing: border-box;
+}
+
+.auth {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 480px;
+}
+
+.auth h1 {
+  margin: 0 0 24px 0;
+  font-size: 32px;
+}
+
+.muted {
+  color: #666;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 15px;
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3f5bd8;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.checkboxRow input {
+  width: auto;
+}
+
+.actions {
+  margin-top: 6px;
+}
+
+.fullBtn {
+  width: 140px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 18px;
+  background: #3f5bd8;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.linkRow {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.linkRow a {
+  color: #3f5bd8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.linkRow a:hover {
+  text-decoration: underline;
+}
+
+/* SignIn specific */
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.forgotLink {
+  font-size: 12px;
+  color: #3f5bd8;
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}
+
+.fullWide {
+  width: 100%;
+}
